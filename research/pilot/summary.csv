@@ -1,0 +1,13 @@
+view,rule,cases,accepted,correct,wrong,review,wrong_pct_of_accepted
+ocr,Single-2,400,305,190,115,95,37.7
+ocr,Single-3,400,139,95,44,261,31.65
+ocr,Present-2,400,272,184,88,128,32.35
+ocr,Present-3,400,127,93,34,273,26.77
+ocr,Qwen-Present,400,291,226,65,109,22.34
+ocr,Qwen-Cycle,400,184,183,1,216,0.54
+text,Single-2,400,367,358,9,33,2.45
+text,Single-3,400,230,230,0,170,0.0
+text,Present-2,400,367,358,9,33,2.45
+text,Present-3,400,230,230,0,170,0.0
+text,Qwen-Present,400,400,400,0,0,0.0
+text,Qwen-Cycle,400,400,400,0,0,0.0

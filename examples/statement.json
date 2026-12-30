@@ -1,0 +1,4 @@
+{
+  "document": "Settlement C11 USD\nItem PREVIOUS CURRENT\nNet payable 873.95 1,034.67\nGross sales 895.32 1,072.33\nRefunds 5.50 23.83\nNetwork fee 5.29 4.61\nService fee 10.58 9.22\nTotal fees 15.87 13.83",
+  "prediction": {"amount": "1034.67", "currency": "USD", "source_line": 3, "source_column": 2}
+}

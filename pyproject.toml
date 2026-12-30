@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pact-verify"
+version = "0.1.0"
+description = "Check extracted settlement amounts against the printed period, row and arithmetic."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["ocr","table-extraction","validation","financial-documents"]
+classifiers = ["Programming Language :: Python :: 3", "Development Status :: 3 - Alpha"]
+
+[project.urls]
+Source = "https://github.com/gordeilukianoff-ui/pact-verify"
+Issues = "https://github.com/gordeilukianoff-ui/pact-verify/issues"
+Research = "https://doi.org/10.5281/zenodo.25765332"
+
+[project.optional-dependencies]
+api = ["fastapi>=0.115,<1", "pydantic>=2.7,<3", "uvicorn>=0.30,<1"]
+test = ["httpx>=0.27,<1","pytest>=8,<10"]
+
+[project.scripts]
+pact-verify = "pact_verify.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pact_verify"]
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/examples", "/README.md", "/LICENSE", "/pyproject.toml"]
