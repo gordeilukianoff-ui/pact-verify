@@ -4,6 +4,7 @@ import sys
 from pathlib import Path
 
 from .core import verify, verify_cycle
+from .verifier import Verifier
 
 
 def main():
@@ -23,9 +24,16 @@ def main():
         if not isinstance(payload, dict) or set(payload) not in (
             {"document", "prediction"},
             {"document", "predictions"},
+            {"document", "extraction"},
+            {"document", "extraction", "decimal_separator"},
         ):
             raise ValueError
-        result = (verify_cycle if "predictions" in payload else verify)(**payload)
+        if "extraction" in payload:
+            result = Verifier(
+                decimal_separator=payload.pop("decimal_separator", ".")
+            ).check(**payload)
+        else:
+            result = (verify_cycle if "predictions" in payload else verify)(**payload)
     except (OSError, ValueError):
         print('{"error":"invalid_input"}', file=sys.stderr)
         return 2
