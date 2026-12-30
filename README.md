@@ -15,8 +15,12 @@ In the [example](https://github.com/gordeilukianoff-ui/pact-verify/blob/main/exa
 
 ## Install and try
 
-Python 3.10 or newer. From a checkout, run `python -m pip install .`. To install the tagged release directly:
+Python 3.10 or newer. The distribution is `pact-verify-sdk`. Import `pact_verify` in Python or run `pact-verify` from a terminal. Use a fresh virtual environment if you installed the 0.1.0 distribution from GitHub. Both distributions use the same import path.
 
+```sh
+python -m pip install pact-verify-sdk==0.2.0
+# Or install directly from the tag
+python -m pip install "git+https://github.com/gordeilukianoff-ui/pact-verify.git@v0.2.0"
 ```sh
 python -m pip install "pact-verify @ git+https://github.com/gordeilukianoff-ui/pact-verify.git@v0.2.0"
 ```
