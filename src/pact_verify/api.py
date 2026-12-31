@@ -20,7 +20,7 @@ class Quartet(Payload):
     predictions: dict[str, dict[str, object]]
 
 
-app = FastAPI(title="PACT Verify", version="0.2.0")
+app = FastAPI(title="PACT Verify", version="0.3.0")
 
 
 @app.exception_handler(RequestValidationError)

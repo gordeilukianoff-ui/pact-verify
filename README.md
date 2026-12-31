@@ -18,12 +18,32 @@ In the [example](https://github.com/gordeilukianoff-ui/pact-verify/blob/main/exa
 Python 3.10 or newer. The distribution is `pact-verify-sdk`. Import `pact_verify` in Python or run `pact-verify` from a terminal. Use a fresh virtual environment if you installed the 0.1.0 distribution from GitHub. Both distributions use the same import path.
 
 ```sh
-python -m pip install pact-verify-sdk==0.2.0
+python -m pip install pact-verify-sdk==0.3.0
 # Or install directly from the tag
-python -m pip install "git+https://github.com/gordeilukianoff-ui/pact-verify.git@v0.2.0"
-```sh
-python -m pip install "pact-verify @ git+https://github.com/gordeilukianoff-ui/pact-verify.git@v0.2.0"
+python -m pip install "git+https://github.com/gordeilukianoff-ui/pact-verify.git@v0.3.0"
 ```
+
+## Check a panel of model replies (0.3)
+
+```python
+from pact_verify import verify_panel
+
+text = """Settlement X USD
+Item CURRENT PREVIOUS
+Gross sales 1512.94 3532.75
+Total fees 23.43 30.65
+Refunds 52.33 54.12
+Net payable 1437.28 3447.98"""
+
+votes = {"a": "1437.28", "b": "$1,437.28", "c": "1437.28", "d": None}
+report = verify_panel(text, votes, required=3)
+assert report.result.reason == "arithmetic_mismatch"
+assert report.result.decision == "review"
+```
+
+Pass the complete roster (2–128 distinct names), including missing votes as `None`. The default requires unanimity. A custom threshold must exceed half the roster. Use plain two-decimal USD amounts, optionally with a dollar sign or comma grouping. Malformed replies abstain. The leading vote count is available even when there is no quorum. A candidate is never authorization to pay.
+
+This entry point uses the strict two-period settlement format. It checks the CURRENT row and arithmetic after voting. Correlated errors that preserve the equation may pass. Damaged labels can send correct candidates to review. Voter identities and independence cannot be inferred from the strings.
 
 ## Check a named period
 
