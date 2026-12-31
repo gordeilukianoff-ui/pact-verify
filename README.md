@@ -127,7 +127,7 @@ CLI exit codes are 0 for accept, 1 for review, 2 for bad input. API endpoints re
 ## Reproduction
 
 - [When Both Columns Balance](https://doi.org/10.5281/zenodo.25765332) contains the earlier paper, 20,000 recorded responses and the original scoring rules. This library has stricter input requirements. The paper's rates do not measure this package.
-- [Four-model consensus study](https://github.com/gordeilukianoff-ui/pact-verify/tree/main/research) tracks a separate experiment with a target of 100,000 new responses.
+- [Four-model consensus study](https://github.com/gordeilukianoff-ui/pact-verify/tree/main/research) reports 100,000 responses on 5,000 synthetic statements. On shared OCR text, all four models agreed on a supported amount 270 times. In 49 cases that amount was wrong.
 - Run `python -m pip install ".[api,test]"` and `python -m pytest -q` from a checkout.
 
 Library and tests under MIT. Research materials have separate terms in the research directory.
