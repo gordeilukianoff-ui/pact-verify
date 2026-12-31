@@ -1,5 +1,7 @@
 # When four models read the same OCR transcript
 
+[Preprint](https://doi.org/10.5281/zenodo.25819889) · [100,000 responses](https://huggingface.co/datasets/gordeilukianoff-ui/pact-consensus-100k) · [Interactive replay](https://huggingface.co/spaces/gordeilukianoff-ui/PACT-Consensus)
+
 Four models agreed on the wrong amount in **49 of 270** unanimous decisions on OCR text (18.1%, 95% Wilson interval 14.0–23.2%). The rule accepted only 5.4% of the 5,000 synthetic statements. Each accepted amount had to appear in the transcript.
 
 [Download the data](https://github.com/gordeilukianoff-ui/pact-verify/releases/download/consensus-100k-v1/consensus-100k-v1.zip) · [Protocol](protocol.md) · [Scoring code](analyze.py)

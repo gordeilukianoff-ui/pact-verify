@@ -16,7 +16,8 @@ classifiers = ["Programming Language :: Python :: 3", "Development Status :: 3 -
 [project.urls]
 Source = "https://github.com/gordeilukianoff-ui/pact-verify"
 Issues = "https://github.com/gordeilukianoff-ui/pact-verify/issues"
-Research = "https://doi.org/10.5281/zenodo.25765332"
+Research = "https://doi.org/10.5281/zenodo.25819889"
+"Period selection study" = "https://doi.org/10.5281/zenodo.25765332"
 
 [project.optional-dependencies]
 api = ["fastapi>=0.115,<1", "pydantic>=2.7,<3", "uvicorn>=0.30,<1"]

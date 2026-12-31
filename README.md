@@ -1,5 +1,7 @@
 # PACT Verify
 
+**Latest study** · [When Four Models Agree and All Four Are Wrong](https://doi.org/10.5281/zenodo.25819889) (100,000 responses, 5,000 synthetic statements).
+
 [Interactive demo](https://huggingface.co/spaces/gordeilukianoff-ui/PACTBench) · [PACTBench](https://github.com/gordeilukianoff-ui/pactbench) · [Recorded data](https://huggingface.co/datasets/gordeilukianoff-ui/pactbench-600)
 
 A Python library for checking a proposed payout against a settlement with 2–24 named periods. The same checks run from the command line and a local HTTP service. The core uses the standard library and never sends documents to an inference service.
